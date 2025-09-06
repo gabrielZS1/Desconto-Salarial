@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desconto salarial</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div>
+        <label>Nome trabalhador: </label>
+        <input type="text" id="txtNome" />
+      </div>
+
+      <div>
+        <label>Ano/mês referência: </label>
+        <input type="text" id="txtRef" />
+      </div>
+
+      <div>
+        <label>Cod. Matricula: </label>
+        <input type="number" id="txtMatri" />
+      </div>
+
+      <div id="results">
+        <ul>
+          <label id="INSS"></label>
+          <br />
+          <label id="FGTS"></label>
+          <br />
+          <label id="IRRF"></label>
+          <br />
+          <label id="vlTransporte"></label>
+          <br />
+          <label id="plSaude"></label>
+        </ul>
+      </div>
+
+      <div>
+        <label>Informe seu Salario: </label>
+        <input type="number" id="idSalario" />
+        <button id="btnCalcular" onclick="CalcularSalario()">CALCULAR</button>
+      </div>
+
+      <label id="desconto"></label>
+      <label id="totalReceber"></label>
+    </div>
+    
+    <script src="./script.js"></script>
+    
+  </body>
+</html>
